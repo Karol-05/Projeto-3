@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header class="navbar navbar-expand-lg sticky-top p-4" id="cabecalho">
+        <div class="container">
+            <h1 class="navbar-brand m-0 section-title">Pet Feliz</h1>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu-navegacao">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="navbar-collapse collapse justify-content-end" id="menu-navegacao">
+                <ul class="nav nav-pills d-block d-md-flex">
+                    <li class="nav-item fw-bold">
+                        <a href="#sobre" class="nav-link">
+                            <i class="bi bi-house-door me-1"></i>
+                            Sobre
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#eventos" class="nav-link">
+                            <i class="bi bi-calendar-check me-1"></i>
+                            Eventos
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#produtos" class="nav-link">
+                            <i class="bi bi-card-text me-1"></i>
+                            Produtos
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#fale-conosco" class="nav-link">
+                            <i class="bi bi-chat-left-text me-1"></i>
+                            Fale conosco
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div data-bs-spy="scroll" data-bs-target="cabecalho" data-bs-smooth-scroll="true">
+        <section id="sobre">
+            <div class="carousel slide" data-bs-ride="carousel" id="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="3000">
+                        <img src="https://media.istockphoto.com/id/1006322426/pt/foto/domestic-pets-hanging-over-white-website-banner.jpg?s=612x612&w=0&k=20&c=JpL-yXsJtMDozzOCCOQVBmDIwkOqLAVYWiBpvzBsXcU=">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="https://media.istockphoto.com/id/1949529749/pt/foto/cute-cat-with-kittens-outdoors.jpg?s=612x612&w=0&k=20&c=cjqxdGldLTom9A3wKVNl7q32MmLp8ieWX92C-M2zl0I=">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="https://media.istockphoto.com/id/2164904082/pt/foto/doctor-veterinarian-is-holding-cute-cat-%C3%A2%C2%A0at-vet-clinic-%C3%A2%C2%A0%C3%A2%C2%A0pet-check-up-and-vaccination.jpg?s=612x612&w=0&k=20&c=BRkYdUVGgbxoPbUgpR5Wz3jRJa3oqtVXiCw5n4SBLfA=">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carousel" class="active" data-bs-slide-to="0"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="2"></button>
+                </div>
+            </div>
+            <div class="pt-5 pb-5">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <img src="https://media.istockphoto.com/id/612739772/pt/foto/collie-fronteira-fofinho-com-grande-animal-de-estima%C3%A7%C3%A3o-osso-em-loja-de-animais-de-estima%C3%A7%C3%A3o.jpg?s=612x612&w=0&k=20&c=GroizKDZ3tg2r0L66bunLafz70BwFz2SNla3Svlm8oc=" class="d-block w-100 rounded" >
+                        </div>
+                        <div class="col-md-7 mt-3 mt-md-0">
+                            <h2 class="section-title">Sobre <span class="text-colored">o PetShop</span></h2>
+                            <p>
+                                Nosso petshop oferece produtos de qualidade, atendimento especializado e muito carinho para cuidar do seu pet com todo o cuidado que ele merece. 🐶🐱
+                            </p>
+                            <h3 class="section-title">Sobre <span class="text-colored">o espaço</span></h3>
+                            <p>
+                                Um ambiente pensado para o conforto e bem-estar dos animais, com espaço organizado, seguro e acolhedor para receber cada pet com tranquilidade. 🏠🐾
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="eventos" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title text-center">Sempre tem espaço <span class="text-colored">para mais 1</span></h2>
+                </div>
+                <div class="row mt-4">
+                    <div class="col-md-4">
+                        <img src="https://media.istockphoto.com/id/1468791740/pt/foto/black-couple-love-or-petting-dog-in-animal-shelter-foster-kennel-or-adoption-center-smile.jpg?s=612x612&w=0&k=20&c=NcYSgBmhG5HCIsO0zSFQuG9UroorQssVb-S3ioLYeRI=" alt="" class="d-block w-100 rounded mb-2">
+                        <h3 class="section-title text-colored fs-4">
+                            <i class="bi bi-calendar-heart-fill"></i>
+                            Doação
+                        </h3>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="https://media.istockphoto.com/id/1175584776/pt/foto/nurse-giving-injection-to-helpless-rabbit-vaccine-research-animal-test-closeup.jpg?s=612x612&w=0&k=20&c=e3D5zn6CRxccIOZfUOf4BRw3CZCPCAJERqvR6--rz2Q=" alt="" class="d-block w-100 rounded mb-2">
+                        <h3 class="section-title text-colored fs-4">
+                            <i class="bi bi-arrow-through-heart-fill"></i>
+                            Vacinação
+                        </h3>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="https://media.istockphoto.com/id/912145654/pt/foto/here-you-go-human-you-can-have-my-paw.jpg?s=612x612&w=0&k=20&c=MDMkUMWGzRlEYZG9vv88tfyTh3QS-bSkEOuThqefpG0=" alt="" class="d-block w-100 rounded mb-2">
+                        <h3 class="section-title text-colored fs-4">
+                            <i class="bi bi-people-fill"></i>
+                            Treinamentos
+                        </h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="produtos" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title text-center mb-5">
+                        Nossos <span class="text-colored">produtos</span>
+                    </h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-2">
+                        <aside>
+                            <nav class="nav nav-pills flex-column nav-produtos">
+                                <button type="button" data-bs-toggle="tab" data-bs-target="#medicamentos" class="fw-bold text-start nav-link text-colored active">Medicamentos</button>
+                                <button type="button" data-bs-toggle="tab" data-bs-target="#brinquedos" class="fw-bold text-start nav-link text-colored">Brinquedos</button>
+                                <button type="button" data-bs-toggle="tab" data-bs-target="#casas" class="fw-bold text-start nav-link text-colored">Casas</button>
+                                <button type="button" data-bs-toggle="tab" data-bs-target="#racao" class="fw-bold text-start nav-link text-colored">Rações</button>
+                                <button type="button" data-bs-toggle="tab" data-bs-target="#passeio" class="fw-bold text-start nav-link text-colored">Para passeios</button>
+                            </nav>
+                        </aside>
+                    </div>
+                    <div class="col-md-10">
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="medicamentos">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="https://media.istockphoto.com/id/1801414577/pt/foto/close-up-a-man-applying-tick-and-flea-prevention-treatment-and-medicine-to-her-dog-or-pet.jpg?s=612x612&w=0&k=20&c=_tuQX9R-5cHuDTc0QfJnqpL7jPrC4qn10GbZpf0J2-s=">
+                                        <h5 class="text-colored fw-bold mt-2">Conheça</h5>
+                                    
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="https://media.istockphoto.com/id/1392917123/pt/foto/woman-giving-tincture-to-cat-at-home-closeup.jpg?s=612x612&w=0&k=20&c=WGFt_3KZTrvUBKkI7lTsFt1TkOORl_vUiePaqyK6E-c=">
+                                        <h5 class="text-colored fw-bold mt-2">Conheça</h5>
+                                    
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="https://media.istockphoto.com/id/1801414577/pt/foto/close-up-a-man-applying-tick-and-flea-prevention-treatment-and-medicine-to-her-dog-or-pet.jpg?s=612x612&w=0&k=20&c=_tuQX9R-5cHuDTc0QfJnqpL7jPrC4qn10GbZpf0J2-s=">
+                                        <h5 class="text-colored fw-bold mt-2">Conheça</h5>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="brinquedos">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="https://media.istockphoto.com/id/909443406/pt/foto/cute-dalmatian-dog-holding-a-ball-in-the-mouth-isolated-on-white.jpg?s=612x612&w=0&k=20&c=cg2ZYoGxwDvvxMS2l6uMGmpgx6_KjxvgYGcTMXfrH5A=">
+                                        <h5 class="text-colored fw-bold mt-2">Conheça</h5>
+                                    
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="https://media.istockphoto.com/id/517345737/pt/foto/periquito-comum.jpg?s=612x612&w=0&k=20&c=1i849caeA_Mo3njQQrGK8NTsEih9sVHWN1NS6GU6ciE=">
+                                        <h5 class="text-colored fw-bold mt-2">Conheça</h5>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="casas">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="https://media.istockphoto.com/id/1268584451/pt/foto/wooden-birdhouse-hanging-on-the-tree-in-garden.jpg?s=612x612&w=0&k=20&c=5T0-B6myi5itgV2vcj8WzyZJxLzwl1tIvtcdtYkZ5Vg=">
+                                        <h5 class="text-colored fw-bold mt-2">Conheça</h5>
+                                    
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="https://media.istockphoto.com/id/1202212894/pt/foto/resting-cute-dog-looking-to-the-camera.jpg?s=612x612&w=0&k=20&c=ajhCSOunmia8GtlCk0refWbLI7N484nnrCkVXWR3EpA=">
+                                        <h5 class="text-colored fw-bold mt-2">Conheça</h5>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="racao">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="https://media.istockphoto.com/id/487531798/pt/foto/publix-completar-nutri%C3%A7%C3%A3o-comida-de-gato-saco.jpg?s=612x612&w=0&k=20&c=1Tpr83f97eP5Tv6LvBDCfgDB4KWrRfGEzEMP63iTbRQ=">
+                                        <h5 class="text-colored fw-bold mt-2">Conheça</h5>
+                                    
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="https://media.istockphoto.com/id/1138657963/pt/foto/dog-food-bag-package-design-near-red-plastic-bowl-with-dry-food-for-dog-3d-rendering.jpg?s=612x612&w=0&k=20&c=te7teBzUWt3VF7bAn1W05EkVTAnES2zEtjeSORY9RN4=">
+                                        <h5 class="text-colored fw-bold mt-2">Conheça</h5>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="passeio">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="https://media.istockphoto.com/id/1215591934/pt/foto/obedient-dachshund-dog-sits-in-blue-pet-carrier-in-public-place-and-waits-the-owner-safe.jpg?s=612x612&w=0&k=20&c=fPg2k930om2CbtHaWKR_F17JbueKASaFkqpLlAPQH6Q=">
+                                        <h5 class="text-colored fw-bold mt-2">Conheça</h5>
+                                    
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="https://media.istockphoto.com/id/147031144/pt/foto/jack-russell-terrier-segurando-leach.jpg?s=612x612&w=0&k=20&c=FIcxlho2PmbHbk_9amkiiYClvKiSmNGI6b4QgGhe0NY=">
+                                        <h5 class="text-colored fw-bold mt-2">Conheça</h5>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>  
+        <section id="fale-conosco" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title text-center">Fale <span class="text-colored">conosco</span></h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-7 mb-5">
+                        <form>
+                            <div class="mb-3">
+                                <label for="nome" class="form-label fw-bold text-colored">Seu nome</label>
+                                <input type="text" id="nome" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label fw-bold text-colored">Seu e-mail</label>
+                                <input type="email" id="email" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="telefone" class="form-label fw-bold text-colored">Seu telefone (opcional)</label>
+                                <input type="tel" id="telefone" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensagem" class="form-label fw-bold text-colored">Sua mensagem</label>
+                                <textarea class="form-control" id="mensagem" required></textarea>
+                            </div>
+                            <button type="submit" class="btn fw-bold">Enviar</button>
+                        </form>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="row">
+                            <h3 class="section-title fs-4 text-colored">
+                                <i class="bi bi-hand-thumbs-up-fill"></i>
+                                Redes sociais
+                            </h3>
+                            <ul class="social-links">
+                                <li class="fs-5">
+                                    <a href="#">
+                                        <i class="bi bi-facebook text-colored"></i>
+                                    </a>
+                                </li>
+                                <li class="fs-5 ms-1 me-1">
+                                    <a href="#">
+                                        <i class="bi bi-instagram text-colored"></i>
+                                    </a>
+                                </li>
+                                <li class="fs-5">
+                                    <a href="#">
+                                        <i class="bi bi-whatsapp text-colored"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="row mt-4">
+                            <h3 class="section-title fs-4 text-colored">
+                                <i class="bi bi-cursor-fill"></i>
+                                Endereço
+                            </h3>
+                            <p>
+                                Rua Feliz nº 20, Bairro Passarinhos - São Paulo - SP
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html
